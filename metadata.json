@@ -1,0 +1,6 @@
+{
+  "name": "ERP Raupp",
+  "description": "Sistema integrado de controle de locação de impressoras, assistência técnica, estoque, contratos de faturamento e Notas Fiscais de entrada com regras da Reforma Tributária (IBS/CBS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
